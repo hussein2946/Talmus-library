@@ -257,6 +257,33 @@
       "bytes": 0,
       "sha256": "",
       "url": ""
+    },
+    {
+      "id": "book-16",
+      "title": "متن إيساغوجي",
+      "author": "أثير الدين الأبهري",
+      "description": "كتاب إيساغوجي لأثير الدين الأبهري هو متن مختصر وتأسيسي في علم المنطق الأرسطي، يُعدّ المدخل الأبرز والأكثر تداولاً للمبتدئين في الحوزات العلمية والمدارس الدينية والجامعات الإسلامية.",
+      "category": "المنطق",
+      "pages": 16,
+      "importance": "تأسيسي",
+      "level": "سهل",
+      "year": "غير محدد",
+      "lang": "ar",
+      "license": "",
+      "cover": "https://raw.githubusercontent.com/hussein2946/talmus-library/main/covers/book-16.png",
+      "parts": 1,
+      "volumes": [
+        {
+          "n": 1,
+          "title": "الجزء 1",
+          "bytes": 312051,
+          "sha256": "4f01e017e22bfd7b39262bad01370c9f35a10ae4a360a62d2a7e9416293d9c39",
+          "url": "https://raw.githubusercontent.com/hussein2946/talmus-library/main/books/book-16-v1.pdf"
+        }
+      ],
+      "bytes": 312051,
+      "sha256": "4f01e017e22bfd7b39262bad01370c9f35a10ae4a360a62d2a7e9416293d9c39",
+      "url": "https://raw.githubusercontent.com/hussein2946/talmus-library/main/books/book-16-v1.pdf"
     }
   ]
 }
