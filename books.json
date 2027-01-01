@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "updatedAt": "2027-01-01T15:46:28.826Z",
+  "books": [
+    {
+      "id": "test-book",
+      "title": "كتاب تجريبي للمكتبة",
+      "author": "تلمّس الحكمة",
+      "description": "ملف من ثلاث صفحات لاختبار التحميل والقراءة وحفظ الصفحة. سيُحذف بعد الاختبار.",
+      "category": "تجربة",
+      "pages": 3,
+      "year": "2027",
+      "lang": "en",
+      "license": "ملف اختبار",
+      "bytes": 1168,
+      "sha256": "9bd43a37180778512e55ebb374ce9bf9f12eb79aaf4072c7b4245460bdb90da0",
+      "url": "https://raw.githubusercontent.com/hussein2946/talmus-library/main/books/test-book.pdf"
+    }
+  ]
+}
