@@ -32,7 +32,8 @@
       "license": "",
       "bytes": 0,
       "sha256": "",
-      "url": ""
+      "url": "",
+      "cover": "https://raw.githubusercontent.com/hussein2946/Talmus-library/main/covers/book-01.jpg"
     },
     {
       "id": "book-02",
@@ -48,7 +49,8 @@
       "license": "",
       "bytes": 0,
       "sha256": "",
-      "url": ""
+      "url": "",
+      "cover": "https://raw.githubusercontent.com/hussein2946/Talmus-library/main/covers/book-02.jpg"
     },
     {
       "id": "book-03",
