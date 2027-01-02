@@ -284,6 +284,33 @@
       "bytes": 312051,
       "sha256": "4f01e017e22bfd7b39262bad01370c9f35a10ae4a360a62d2a7e9416293d9c39",
       "url": "https://raw.githubusercontent.com/hussein2946/talmus-library/main/books/book-16-v1.pdf"
+    },
+    {
+      "id": "book-17",
+      "title": "السلم المنورق",
+      "author": "عبد الرحمن الأخضري",
+      "description": "السُّلَّم المُنَورَق في علم المنطق هو منظومة تعليمية مختصرة للعلامة عبد الرحمن الأخضري الجزائري البسكري، وتُعدّ من أشهر المتون التمهيدية لضبط قواعد التفكير والاستدلال في التراث الإسلامي.",
+      "category": "المنطق",
+      "pages": 11,
+      "importance": "تأسيسي",
+      "level": "سهل",
+      "year": "941",
+      "lang": "ar",
+      "license": "",
+      "cover": "",
+      "parts": 1,
+      "volumes": [
+        {
+          "n": 1,
+          "title": "الجزء 1",
+          "bytes": 640273,
+          "sha256": "7b14319b9eae9d9d9e061954bf0f217e32cd8feb7bb2ca7c0307315a1f0c371a",
+          "url": "https://raw.githubusercontent.com/hussein2946/Talmus-library/main/books/book-17-v1.pdf"
+        }
+      ],
+      "bytes": 640273,
+      "sha256": "7b14319b9eae9d9d9e061954bf0f217e32cd8feb7bb2ca7c0307315a1f0c371a",
+      "url": "https://raw.githubusercontent.com/hussein2946/Talmus-library/main/books/book-17-v1.pdf"
     }
   ]
 }
